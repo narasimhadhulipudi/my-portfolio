@@ -1,0 +1,74 @@
+/* Scroll Arrow Component */
+.scroll-arrow {
+    position: fixed;
+    bottom: 2rem;
+    right: 2rem;
+    z-index: 1000;
+}
+
+.scroll-line {
+    width: 2px;
+    height: 40px;
+    background: var(--text-muted);
+    position: relative;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    opacity: 0;
+    visibility: hidden;
+}
+
+.scroll-line::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 1px;
+    height: 20px;
+    background: var(--text-primary);
+    animation: scrollPulse 2s infinite;
+}
+
+.scroll-line::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 0;
+    height: 0;
+    border-left: 3px solid transparent;
+    border-right: 3px solid transparent;
+    border-top: 6px solid var(--text-primary);
+}
+
+.scroll-line:hover {
+    background: var(--text-primary);
+}
+
+.scroll-line:hover::before {
+    background: var(--accent-purple);
+}
+
+.scroll-line:hover::after {
+    border-top-color: var(--accent-purple);
+}
+
+@keyframes scrollPulse {
+    0%, 100% {
+        opacity: 1;
+        transform: translateX(-50%) translateY(0);
+    }
+    50% {
+        opacity: 0.3;
+        transform: translateX(-50%) translateY(10px);
+    }
+}
+
+/* Responsive Scroll Arrow */
+@media (max-width: 768px) {
+    .scroll-arrow {
+        bottom: 1rem;
+        right: 1rem;
+    }
+}

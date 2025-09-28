@@ -1,0 +1,114 @@
+/* Experience Component */
+.experience {
+    padding: 6rem 0;
+    background: var(--bg-primary);
+}
+
+.section-title {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--text-primary);
+    margin-bottom: 3rem;
+    letter-spacing: 0.1em;
+}
+
+.experience-content {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 4rem;
+    align-items: start;
+}
+
+.company-list {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.company-item {
+    padding: 1rem 1.5rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    border-radius: 8px;
+    color: var(--text-secondary);
+    font-weight: 500;
+}
+
+.company-item:hover {
+    background: var(--bg-secondary);
+    color: var(--text-primary);
+}
+
+.company-item.active {
+    background: var(--bg-tertiary);
+    color: var(--text-primary);
+}
+
+.job-details {
+    color: var(--text-primary);
+}
+
+.job-info {
+    margin-bottom: 2rem;
+}
+
+.job-title {
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: var(--text-primary);
+    margin-bottom: 0.5rem;
+}
+
+.job-company {
+    font-size: 1.1rem;
+    color: var(--text-secondary);
+    margin-bottom: 0.5rem;
+}
+
+.job-dates {
+    font-size: 0.95rem;
+    color: var(--text-muted);
+    text-align: right;
+}
+
+.job-responsibilities {
+    list-style: none;
+    padding: 0;
+}
+
+.job-responsibilities li {
+    padding: 0.75rem 0;
+    color: var(--text-primary);
+    position: relative;
+    padding-left: 1.5rem;
+    line-height: 1.6;
+}
+
+.job-responsibilities li::before {
+    content: '•';
+    position: absolute;
+    left: 0;
+    color: var(--accent-purple);
+    font-weight: bold;
+    font-size: 1.2rem;
+}
+
+/* Responsive Experience */
+@media (max-width: 768px) {
+    .experience-content {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+    }
+    
+    .company-list {
+        flex-direction: row;
+        overflow-x: auto;
+        gap: 1rem;
+        padding-bottom: 1rem;
+    }
+    
+    .company-item {
+        white-space: nowrap;
+        min-width: fit-content;
+    }
+}

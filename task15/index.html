@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Darlene Robertson - Portfolio</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <!-- Navigation -->
+    <nav class="navbar">
+      <div class="nav-container">
+        <div class="nav-logo">
+          <span class="logo-text">DR.</span>
+        </div>
+        <ul class="nav-menu">
+          <li class="nav-item">
+            <a href="#projects" class="nav-link">Projects</a>
+          </li>
+          <li class="nav-item">
+            <a href="#experience" class="nav-link">Resume</a>
+          </li>
+          <li class="nav-item">
+            <a href="#contact" class="nav-link">Contact</a>
+          </li>
+          <li class="nav-item">
+            <button id="theme-toggle-btn" class="theme-btn">
+              <i class="fas fa-sun"></i>
+              <i class="fas fa-moon"></i>
+            </button>
+          </li>
+        </ul>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero-content">
+          <div class="hero-greeting">Hey, I'm</div>
+          <h1 class="hero-name">Narasimha Dhulipudi</h1>
+          <p class="hero-description">
+            is a recent graduate of Vignan University with a B.Tech in Computer
+            Science and Engineering. He is an aspiring software developer with a
+            strong foundation in computer science principles. He is eager to
+            apply his academic knowledge and passion for technology to create
+            innovative solutions and contribute to the software development
+            field.
+          </p>
+          <div class="hero-buttons">
+            <a
+              href="dhulipudibvnr491@gmail.com"
+              class="btn btn-social btn-email"
+            >
+              <i class="fas fa-envelope"></i>
+              Send an email
+            </a>
+            <a
+              href="https://www.linkedin.com/in/b-v-narasimha-rao-dhulipudi"
+              class="btn btn-social btn-linkedin"
+            >
+              <i class="fab fa-linkedin-in"></i>
+              Linkedin
+            </a>
+            <a href="https://upwork.com" class="btn btn-social btn-upwork">
+              <i class="fab fa-upwork"></i>
+              Upwork
+            </a>
+            <a
+              href="https://github.com/narasimhadhulipudi"
+              class="btn btn-social btn-github"
+            >
+              <i class="fab fa-github"></i>
+              Github
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="experience">
+      <div class="container">
+        <h2 class="section-title">EXPERIENCE</h2>
+        <div class="experience-content">
+          <div class="company-list">
+            <div class="company-item active" data-company="selfbook">
+              <span>Selfbook</span>
+            </div>
+            <div class="company-item" data-company="wevoz">
+              <span>Wevoz</span>
+            </div>
+            <div class="company-item" data-company="freebeings">
+              <span>FreeBeings</span>
+            </div>
+            <div class="company-item" data-company="tdf">
+              <span>TDF</span>
+            </div>
+            <div class="company-item" data-company="upwork">
+              <span>Upwork</span>
+            </div>
+            <div class="company-item" data-company="shoppy">
+              <span>Shoppy</span>
+            </div>
+          </div>
+          <div class="job-details">
+            <div class="job-info">
+              <h3 class="job-title">Software Developer (Remote)</h3>
+              <div class="job-company">Selfbook / US - New York</div>
+              <div class="job-dates">Jun 2021 - Present</div>
+            </div>
+            <ul class="job-responsibilities">
+              <li>
+                Developing screens and UI components for the web application
+                using React and Tailwind
+              </li>
+              <li>
+                Fixing UI Issues and integrating backend APIs with Redux Saga
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Projects Section -->
+    <section id="projects" class="featured-projects">
+      <div class="container">
+        <h2 class="section-title">FEATURED PROJECTS</h2>
+        <div class="projects-grid">
+          <div class="project-card">
+            <div class="project-image">
+              <img
+                src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMzAwIiBoZWlnaHQ9IjIwMCIgdmlld0JveD0iMCAwIDMwMCAyMDAiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+CjxyZWN0IHdpZHRoPSIzMDAiIGhlaWdodD0iMjAwIiBmaWxsPSIjZmZmZmZmIi8+CjxwYXRoIGQ9Ik0xNTAgNTBMMjAwIDEwMEwxNTAgMTUwTDEwMCAxMDBMMTUwIDUwWiIgZmlsbD0iI2ZmOGUwMCIvPgo8cGF0aCBkPSJNMTUwIDgwTDE4MCAxMDBMMTUwIDEyMEwxMjAgMTAwTDE1MCA4MFoiIGZpbGw9IiNmZmJmMDAiLz4KPC9zdmc+"
+                alt="IntenseProxy"
+              />
+            </div>
+            <div class="project-content">
+              <h3 class="project-title">IntenseProxy</h3>
+              <p class="project-description">
+                Proxy provider website including authentication, dashboard and
+                dynamic features.
+              </p>
+              <div class="project-tech">
+                React - Bootstrap - Styled Components
+              </div>
+              <div class="project-buttons">
+                <a href="#" class="btn btn-project">
+                  <i class="fas fa-external-link-alt"></i>
+                  Live demo
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="project-card">
+            <div class="project-image">
+              <img
+                src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMzAwIiBoZWlnaHQ9IjIwMCIgdmlld0JveD0iMCAwIDMwMCAyMDAiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+CjxyZWN0IHdpZHRoPSIzMDAiIGhlaWdodD0iMjAwIiBmaWxsPSIjZjBmMGYwIi8+CjxwYXRoIGQ9Ik0xNTAgNTBMMjAwIDEwMEwxNTAgMTUwTDEwMCAxMDBMMTUwIDUwWiIgZmlsbD0iI2UwZTBmMCIvPgo8cGF0aCBkPSJNMTUwIDgwTDE4MCAxMDBMMTUwIDEyMEwxMjAgMTAwTDE1MCA4MFoiIGZpbGw9IiNjMGMwYzAiLz4KPC9zdmc+"
+                alt="$AAPE Coin"
+              />
+            </div>
+            <div class="project-content">
+              <h3 class="project-title">$AAPE Coin</h3>
+              <p class="project-description">
+                Site for a BSC based coin called $AAPE.
+              </p>
+              <div class="project-tech">Vue - Nuxt - Netlify</div>
+              <div class="project-buttons">
+                <a href="#" class="btn btn-project">
+                  <i class="fas fa-external-link-alt"></i>
+                  Live demo
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="project-card">
+            <div class="project-image">
+              <img
+                src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMzAwIiBoZWlnaHQ9IjIwMCIgdmlld0JveD0iMCAwIDMwMCAyMDAiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+CjxyZWN0IHdpZHRoPSIzMDAiIGhlaWdodD0iMjAwIiBmaWxsPSIjZjBmMGYwIi8+CjxwYXRoIGQ9Ik0xNTAgNTBMMjAwIDEwMEwxNTAgMTUwTDEwMCAxMDBMMTUwIDUwWiIgZmlsbD0iI2UwZTBmMCIvPgo8cGF0aCBkPSJNMTUwIDgwTDE4MCAxMDBMMTUwIDEyMEwxMjAgMTAwTDE1MCA4MFoiIGZpbGw9IiNjMGMwYzAiLz4KPC9zdmc+"
+                alt="Blockchain Explorer"
+              />
+            </div>
+            <div class="project-content">
+              <h3 class="project-title">
+                Blockchain Explorer; Hive Attention Tokens
+              </h3>
+              <p class="project-description">
+                Sidechain explorer open source project (block explorer) for
+                transactions.
+              </p>
+              <div class="project-tech">React - TailwindCSS - Contest API</div>
+              <div class="project-buttons">
+                <a href="#" class="btn btn-project">
+                  <i class="fas fa-external-link-alt"></i>
+                  Live demo
+                </a>
+                <a href="#" class="github-icon">
+                  <i class="fab fa-github"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="project-card">
+            <div class="project-image">
+              <img
+                src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMzAwIiBoZWlnaHQ9IjIwMCIgdmlld0JveD0iMCAwIDMwMCAyMDAiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+CjxyZWN0IHdpZHRoPSIzMDAiIGhlaWdodD0iMjAwIiBmaWxsPSIjZjBmMGYwIi8+CjxwYXRoIGQ9Ik0xNTAgNTBMMjAwIDEwMEwxNTAgMTUwTDEwMCAxMDBMMTUwIDUwWiIgZmlsbD0iI2UwZTBmMCIvPgo8cGF0aCBkPSJNMTUwIDgwTDE4MCAxMDBMMTUwIDEyMEwxMjAgMTAwTDE1MCA4MFoiIGZpbGw9IiNjMGMwYzAiLz4KPC9zdmc+"
+                alt="GitProfile"
+              />
+            </div>
+            <div class="project-content">
+              <h3 class="project-title">GitProfile</h3>
+              <p class="project-description">
+                A nicer look to Github profiles using features such as user
+                search, authentication using Firebase and charts using the
+                GitHub API.
+              </p>
+              <div class="project-tech">
+                React - Redux - Firebase - GitHub API
+              </div>
+              <div class="project-buttons">
+                <a href="#" class="btn btn-project">
+                  <i class="fas fa-external-link-alt"></i>
+                  Live demo
+                </a>
+                <a href="#" class="github-icon">
+                  <i class="fab fa-github"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="project-card">
+            <div class="project-image">
+              <img
+                src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMzAwIiBoZWlnaHQ9IjIwMCIgdmlld0JveD0iMCAwIDMwMCAyMDAiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+CjxyZWN0IHdpZHRoPSIzMDAiIGhlaWdodD0iMjAwIiBmaWxsPSIjZjBmMGYwIi8+CjxwYXRoIGQ9Ik0xNTAgNTBMMjAwIDEwMEwxNTAgMTUwTDEwMCAxMDBMMTUwIDUwWiIgZmlsbD0iI2UwZTBmMCIvPgo8cGF0aCBkPSJNMTUwIDgwTDE4MCAxMDBMMTUwIDEyMEwxMjAgMTAwTDE1MCA4MFoiIGZpbGw9IiNjMGMwYzAiLz4KPC9zdmc+"
+                alt="MovieDB"
+              />
+            </div>
+            <div class="project-content">
+              <h3 class="project-title">MovieDB</h3>
+              <p class="project-description">
+                TV application, displays different categories of movies/shows
+                (popular, in theaters, trending etc) alongside a search option
+                using TheMovieDB API for the data.
+              </p>
+              <div class="project-tech">React.js - Redux - TheMovieDB API</div>
+              <div class="project-buttons">
+                <a href="#" class="btn btn-project">
+                  <i class="fas fa-external-link-alt"></i>
+                  Live demo
+                </a>
+                <a href="#" class="github-icon">
+                  <i class="fab fa-github"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="project-card">
+            <div class="project-image">
+              <img
+                src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMzAwIiBoZWlnaHQ9IjIwMCIgdmlld0JveD0iMCAwIDMwMCAyMDAiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+CjxyZWN0IHdpZHRoPSIzMDAiIGhlaWdodD0iMjAwIiBmaWxsPSIjZjBmMGYwIi8+CjxwYXRoIGQ9Ik0xNTAgNTBMMjAwIDEwMEwxNTAgMTUwTDEwMCAxMDBMMTUwIDUwWiIgZmlsbD0iI2UwZTBmMCIvPgo8cGF0aCBkPSJNMTUwIDgwTDE4MCAxMDBMMTUwIDEyMEwxMjAgMTAwTDE1MCA4MFoiIGZpbGw9IiNjMGMwYzAiLz4KPC9zdmc+"
+                alt="Soundify"
+              />
+            </div>
+            <div class="project-content">
+              <h3 class="project-title">Soundify</h3>
+              <p class="project-description">
+                Music search application, displays informations about artists
+                such as albums, biography, songs that are available on youtube
+                and much more using TheAudioDB API.
+              </p>
+              <div class="project-tech">Vue.js - Vuex - TheAudioDB API</div>
+              <div class="project-buttons">
+                <a href="#" class="btn btn-project">
+                  <i class="fas fa-external-link-alt"></i>
+                  Live demo
+                </a>
+                <a href="#" class="github-icon">
+                  <i class="fab fa-github"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="project-card">
+            <div class="project-image">
+              <img
+                src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMzAwIiBoZWlnaHQ9IjIwMCIgdmlld0JveD0iMCAwIDMwMCAyMDAiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+CjxyZWN0IHdpZHRoPSIzMDAiIGhlaWdodD0iMjAwIiBmaWxsPSIjZjBmMGYwIi8+CjxwYXRoIGQ9Ik0xNTAgNTBMMjAwIDEwMEwxNTAgMTUwTDEwMCAxMDBMMTUwIDUwWiIgZmlsbD0iI2UwZTBmMCIvPgo8cGF0aCBkPSJNMTUwIDgwTDE4MCAxMDBMMTUwIDEyMEwxMjAgMTAwTDE1MCA4MFoiIGZpbGw9IiNjMGMwYzAiLz4KPC9zdmc+"
+                alt="Mu6icbot"
+              />
+            </div>
+            <div class="project-content">
+              <h3 class="project-title">Mu6icbot</h3>
+              <p class="project-description">
+                Discord music bot using Node.js and Discord's API library to
+                play music through YouTube, added Genius API making the bot
+                capable to pull the lyrics for the current playing song.
+              </p>
+              <div class="project-tech">
+                Discord Library - Node.js - Genius API - Youtube API
+              </div>
+              <div class="project-buttons">
+                <a href="#" class="btn btn-project">
+                  <i class="fas fa-external-link-alt"></i>
+                  Live demo
+                </a>
+                <a href="#" class="github-icon">
+                  <i class="fab fa-github"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="project-card">
+            <div class="project-image">
+              <img
+                src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMzAwIiBoZWlnaHQ9IjIwMCIgdmlld0JveD0iMCAwIDMwMCAyMDAiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+CjxyZWN0IHdpZHRoPSIzMDAiIGhlaWdodD0iMjAwIiBmaWxsPSIjZjBmMGYwIi8+CjxwYXRoIGQ9Ik0xNTAgNTBMMjAwIDEwMEwxNTAgMTUwTDEwMCAxMDBMMTUwIDUwWiIgZmlsbD0iI2UwZTBmMCIvPgo8cGF0aCBkPSJNMTUwIDgwTDE4MCAxMDBMMTUwIDEyMEwxMjAgMTAwTDE1MCA4MFoiIGZpbGw9IiNjMGMwYzAiLz4KPC9zdmc+"
+                alt="IntenseProxy"
+              />
+            </div>
+            <div class="project-content">
+              <h3 class="project-title">IntenseProxy</h3>
+              <p class="project-description">
+                Proxy provider website including authentication, dashboard and
+                dynamic features.
+              </p>
+              <div class="project-tech">
+                React - Bootstrap - Styled Components
+              </div>
+              <div class="project-buttons">
+                <a href="#" class="btn btn-project">
+                  <i class="fas fa-external-link-alt"></i>
+                  Live demo
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="project-card">
+            <div class="project-image">
+              <img
+                src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMzAwIiBoZWlnaHQ9IjIwMCIgdmlld0JveD0iMCAwIDMwMCAyMDAiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+CjxyZWN0IHdpZHRoPSIzMDAiIGhlaWdodD0iMjAwIiBmaWxsPSIjZjBmMGYwIi8+CjxwYXRoIGQ9Ik0xNTAgNTBMMjAwIDEwMEwxNTAgMTUwTDEwMCAxMDBMMTUwIDUwWiIgZmlsbD0iI2UwZTBmMCIvPgo8cGF0aCBkPSJNMTUwIDgwTDE4MCAxMDBMMTUwIDEyMEwxMjAgMTAwTDE1MCA4MFoiIGZpbGw9IiNjMGMwYzAiLz4KPC9zdmc+"
+                alt="IntenseProxy"
+              />
+            </div>
+            <div class="project-content">
+              <h3 class="project-title">IntenseProxy</h3>
+              <p class="project-description">
+                Proxy provider website including authentication, dashboard and
+                dynamic features.
+              </p>
+              <div class="project-tech">
+                React - Bootstrap - Styled Components
+              </div>
+              <div class="project-buttons">
+                <a href="#" class="btn btn-project">
+                  <i class="fas fa-external-link-alt"></i>
+                  Live demo
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- More Projects Section -->
+    <section class="more-projects">
+      <div class="container">
+        <h2 class="section-title">MORE PROJECTS</h2>
+        <div class="more-projects-grid">
+          <div class="project-card-small">
+            <div class="project-content">
+              <h3 class="project-title">Vue Weather APP</h3>
+              <p class="project-description">
+                Weather application built with Vue.js featuring real-time
+                weather data and location-based forecasts.
+              </p>
+              <div class="project-tech">Vue.js API Weather</div>
+              <div class="project-buttons">
+                <a href="#" class="btn btn-project">
+                  <i class="fas fa-external-link-alt"></i>
+                  Live demo
+                </a>
+                <a href="#" class="github-icon">
+                  <i class="fab fa-github"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="project-card-small">
+            <div class="project-content">
+              <h3 class="project-title">Vuewinder</h3>
+              <p class="project-description">
+                Social media dashboard with analytics and content management
+                features for influencers.
+              </p>
+              <div class="project-tech">Vue.js Node.js Express</div>
+              <div class="project-buttons">
+                <a href="#" class="btn btn-project">
+                  <i class="fas fa-external-link-alt"></i>
+                  Live demo
+                </a>
+                <a href="#" class="github-icon">
+                  <i class="fab fa-github"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Scroll Arrow -->
+    <div class="scroll-arrow">
+      <div id="scroll-indicator" class="scroll-line"></div>
+    </div>
+
+    <!-- Footer -->
+    <footer id="contact" class="footer">
+      <div class="container">
+        <div class="footer-content">
+          <p>&copy; 2024 Darlene Robertson. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
